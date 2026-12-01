@@ -47,4 +47,4 @@ Jupyter Notebook
 
 ### 📫 ช่องทางการติดต่อ (Connect with me)
 [![Email](https://shields.io)](mailto:phutthiphong.n@kkumail.com)
-[![LinkedIn](https://shields.io)]([https://linkedin.com](https://phut-nine.vercel.app/))
+[![LinkedIn](https://shields.io)](https://phut-nine.vercel.app/))
