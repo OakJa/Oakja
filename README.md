@@ -11,15 +11,13 @@
 
 Skills
 
-IT SUPPORT
-เครื่องมือและระบบที่คุ้นเคย
+
 
 Cisco
 Docker
 Microsoft Office
 Google Workspace
-PROGRAMMING
-ภาษาและเทคโนโลยีที่ใช้พัฒนา
+
 
 Next.js
 TypeScript
@@ -31,7 +29,7 @@ SQL
 SQLite
 Prisma
 AI & DATA
-เครื่องมือและแนวคิดจากโครงงาน
+
 
 AI
 TF-IDF
